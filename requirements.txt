@@ -1,0 +1,27 @@
+# YOLOv11 輪胎偵測專案 - 依賴套件
+
+# 核心套件
+ultralytics>=8.3.0      # YOLOv11 物件偵測框架
+torch>=2.0.0            # PyTorch 深度學習框架
+torchvision>=0.15.0     # PyTorch 視覺工具
+
+# Web 應用
+streamlit>=1.30.0       # Web 介面框架
+
+# 圖像處理
+pillow>=10.0.0          # 圖像讀取和處理
+opencv-python>=4.8.0    # 電腦視覺庫
+numpy>=1.24.0           # 數值計算
+
+# 資料處理和可視化
+pandas>=2.0.0           # 資料處理
+matplotlib>=3.7.0       # 繪圖庫
+seaborn>=0.12.0         # 統計圖表
+
+# 進度條和工具
+tqdm>=4.65.0            # 進度條
+pyyaml>=6.0             # YAML 配置文件解析
+
+# 可選：GPU 加速（如有 NVIDIA GPU）
+# 安裝 CUDA 版本的 PyTorch:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
